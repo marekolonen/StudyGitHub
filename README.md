@@ -9,7 +9,7 @@ See projekt on mõeldud GitHubi ja GitHub Desktopi põhitoimingute harjutamiseks
 
 \## Kasutamine
 
-1\. StudyGitHub või veebileht.
+1\. Ava projekti fail või veebileht.
 
 2\. Sisesta vajalik info või vali sobiv tegevus.
 
